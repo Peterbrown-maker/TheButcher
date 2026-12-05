@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+# Logs
+>>>>>>> 75cd753872a2616b6703381ac66cf69e23ac0062
 logs
 *.log
 npm-debug.log*
@@ -11,6 +15,10 @@ dist
 dist-ssr
 *.local
 
+<<<<<<< HEAD
+=======
+# Editor directories and files
+>>>>>>> 75cd753872a2616b6703381ac66cf69e23ac0062
 .vscode/*
 !.vscode/extensions.json
 .idea
@@ -20,4 +28,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+<<<<<<< HEAD
 .env
+=======
+>>>>>>> 75cd753872a2616b6703381ac66cf69e23ac0062
